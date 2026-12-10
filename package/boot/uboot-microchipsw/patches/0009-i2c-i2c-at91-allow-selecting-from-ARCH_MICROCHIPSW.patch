@@ -1,4 +1,4 @@
-From a6a3c5438ae73a14fda838763f4ace4b2b6b9f20 Mon Sep 17 00:00:00 2001
+From 3c8dba077af9e926e672208260faded779ba7579 Mon Sep 17 00:00:00 2001
 From: Robert Marko <robert.marko@sartura.hr>
 Date: Mon, 19 Jan 2026 13:30:27 +0100
 Subject: [PATCH 09/17] i2c: i2c-at91: allow selecting from ARCH_MICROCHIPSW

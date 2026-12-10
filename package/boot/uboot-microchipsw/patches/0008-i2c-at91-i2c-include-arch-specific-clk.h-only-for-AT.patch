@@ -1,4 +1,4 @@
-From 6ab447ab0490b23f424d437fa8b1e14fa4c87bf2 Mon Sep 17 00:00:00 2001
+From a28739ef82cd23273fe39648143b98903dc64bfc Mon Sep 17 00:00:00 2001
 From: Robert Marko <robert.marko@sartura.hr>
 Date: Mon, 19 Jan 2026 13:29:50 +0100
 Subject: [PATCH 08/17] i2c: at91-i2c: include arch specific clk.h only for

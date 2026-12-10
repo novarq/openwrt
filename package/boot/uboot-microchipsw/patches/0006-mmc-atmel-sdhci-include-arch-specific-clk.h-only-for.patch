@@ -1,4 +1,4 @@
-From d57e2958dc7e70031eacaf04e813390815193666 Mon Sep 17 00:00:00 2001
+From 44c9eb43659043bc444695f2092d8c59a210ff0a Mon Sep 17 00:00:00 2001
 From: Robert Marko <robert.marko@sartura.hr>
 Date: Tue, 30 Dec 2025 17:28:51 +0100
 Subject: [PATCH 06/17] mmc: atmel-sdhci: include arch specific clk.h only for

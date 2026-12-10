@@ -1,4 +1,4 @@
-From ff476d7eb7eb4acf6dd6681a3464bf308359ae3e Mon Sep 17 00:00:00 2001
+From c244fc3bd791efa341db32c722483c50678a77f9 Mon Sep 17 00:00:00 2001
 From: Robert Marko <robert.marko@sartura.hr>
 Date: Fri, 5 Dec 2025 11:47:23 +0100
 Subject: [PATCH 07/17] mmc: atmel-sdhci: add support for LAN969x
@@ -14,7 +14,7 @@ Signed-off-by: Robert Marko <robert.marko@sartura.hr>
 
 --- a/drivers/mmc/Kconfig
 +++ b/drivers/mmc/Kconfig
-@@ -565,7 +565,7 @@ config MMC_SDHCI_ASPEED
+@@ -596,7 +596,7 @@ config MMC_SDHCI_ASPEED
  
  config MMC_SDHCI_ATMEL
  	bool "Atmel SDHCI controller support"

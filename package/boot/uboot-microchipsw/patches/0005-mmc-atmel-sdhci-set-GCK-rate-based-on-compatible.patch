@@ -1,4 +1,4 @@
-From 2811b2fe69bab6e9ab7e405dd7d83fd1360bc604 Mon Sep 17 00:00:00 2001
+From 1c6b5124042b339703fa097ab5b10fecb932bbf9 Mon Sep 17 00:00:00 2001
 From: Robert Marko <robert.marko@sartura.hr>
 Date: Fri, 5 Dec 2025 11:45:42 +0100
 Subject: [PATCH 05/17] mmc: atmel-sdhci: set GCK rate based on compatible

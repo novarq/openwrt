@@ -1,7 +1,7 @@
-From 5890454189277a68e5fed50bb4323612099202b4 Mon Sep 17 00:00:00 2001
+From 2b9e991153e3b64c9065c8375092897e45ac474d Mon Sep 17 00:00:00 2001
 From: Robert Marko <robert.marko@sartura.hr>
 Date: Thu, 18 Dec 2025 12:57:33 +0100
-Subject: [PATCH 12/17] net: add Microchip SparX-5 and LAN969x support
+Subject: [PATCH 13/17] net: add Microchip SparX-5 and LAN969x support
 
 Add support for Microchip SparX-5 and LAN969x networking.
 Currently, only the "management" ports via RGMII are supported.

@@ -1,4 +1,4 @@
-From b7aef16df60bf7d0d46dc995a373d28eb4f50561 Mon Sep 17 00:00:00 2001
+From 605120f5e44c5f03a13544bd33f7243b614fb68b Mon Sep 17 00:00:00 2001
 From: Robert Marko <robert.marko@sartura.hr>
 Date: Tue, 13 Jan 2026 12:20:37 +0100
 Subject: [PATCH 16/17] microchip: lan969x: add OpenWrt default environment
@@ -36,4 +36,4 @@ Signed-off-by: Robert Marko <robert.marko@sartura.hr>
 +CONFIG_ENV_SOURCE_FILE="lan969x"
  CONFIG_NR_DRAM_BANKS=3
  CONFIG_ENV_OFFSET=0x0
- CONFIG_DEFAULT_DEVICE_TREE="lan9696-ev23x71a"
+ CONFIG_DEFAULT_DEVICE_TREE="microchip/lan9696-ev23x71a"

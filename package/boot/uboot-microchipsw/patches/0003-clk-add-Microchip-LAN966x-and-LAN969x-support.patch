@@ -1,4 +1,4 @@
-From a92e1d8da2de5e5ede7ec97a8df5603a6e6bfb72 Mon Sep 17 00:00:00 2001
+From 74600d310d8dd37de174838837244d28c675d17f Mon Sep 17 00:00:00 2001
 From: Robert Marko <robert.marko@sartura.hr>
 Date: Fri, 5 Dec 2025 11:12:58 +0100
 Subject: [PATCH 03/17] clk: add Microchip LAN966x and LAN969x support

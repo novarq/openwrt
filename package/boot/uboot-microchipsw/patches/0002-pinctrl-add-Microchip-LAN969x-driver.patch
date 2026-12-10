@@ -1,4 +1,4 @@
-From c79ea0bb0241734ca5c242bd190c2822f9500eb5 Mon Sep 17 00:00:00 2001
+From 0f10bb28ca61358085ff21da16c165f0907828ae Mon Sep 17 00:00:00 2001
 From: Robert Marko <robert.marko@sartura.hr>
 Date: Thu, 4 Dec 2025 17:42:37 +0100
 Subject: [PATCH 02/17] pinctrl: add Microchip LAN969x driver
@@ -19,7 +19,7 @@ Signed-off-by: Robert Marko <robert.marko@sartura.hr>
 
 --- a/drivers/pinctrl/Kconfig
 +++ b/drivers/pinctrl/Kconfig
-@@ -227,6 +227,14 @@ config PINCTRL_INTEL
+@@ -234,6 +234,14 @@ config PINCTRL_INTEL
  	  driver which must be separately enabled. The driver supports setting
  	  pins on start-up and changing the GPIO attributes.
  

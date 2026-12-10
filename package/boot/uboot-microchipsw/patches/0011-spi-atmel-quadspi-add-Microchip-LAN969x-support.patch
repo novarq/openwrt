@@ -1,4 +1,4 @@
-From c8ea2cc976d650f39cf8dd2021f951b669a0f233 Mon Sep 17 00:00:00 2001
+From f3ad4328ff3de493186c48ac363361c69ba499d9 Mon Sep 17 00:00:00 2001
 From: Robert Marko <robert.marko@sartura.hr>
 Date: Mon, 15 Dec 2025 23:03:02 +0100
 Subject: [PATCH 11/17] spi: atmel-quadspi: add Microchip LAN969x support
