@@ -62,6 +62,7 @@ define Device/novarq_tactical-1000
 	DEVICE_VENDOR := Novarq
 	DEVICE_MODEL := Tactical 1000
 	SOC := lan9696
+	DEVICE_DTS_OVERLAY := lan9696-tactical-1000-poe
 	DEVICE_PACKAGES := kmod-i2c-mux-gpio \
 		kmod-gpio-pwm kmod-hwmon-pwmfan kmod-hwmon-gpiofan \
 		kmod-rtc-ds1307 kmod-hwmon-lm75

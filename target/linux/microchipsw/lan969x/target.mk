@@ -1,6 +1,6 @@
 SUBTARGET:=lan969x
 BOARDNAME:=Microchip LAN969x switches
-FEATURES+= boot-part rootfs-part
+FEATURES+= boot-part rootfs-part dt-overlay
 
 DEFAULT_PACKAGES += kmod-sparx5-switch kmod-sfp kmod-phy-micrel \
 	kmod-usb3 kmod-usb-dwc3 \
